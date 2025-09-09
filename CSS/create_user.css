@@ -1,0 +1,353 @@
+* {
+    max-width: 200%;
+    max-height: 200%;
+}
+
+body {
+    background-image: url(../Pictures/blog_background.jpg);
+    background-size: cover; /* Covers the entire viewport */
+    background-position: center; /* Centers the image */
+    background-attachment: fixed; /* Keeps it in place while scrolling */
+    background-color: white;
+
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    font-family: serif;
+    font-size: 16px;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+#title h1 {
+    transform: translateX(10%);
+
+    color: orange;
+    font-family: monospace;
+    font-size: 30px;
+    white-space: nowrap; /* Kein Zeilenumbruch */
+    overflow: hidden; /* Versteckt den Text, bis er "getippt" wird */
+    border-right: 2px solid black; /* Blinker-Effekt */
+    width: 20; /* Startet leer */
+
+    animation:
+        typing 4s steps(20, end) forwards,
+        blink 1s step-end infinite;
+}
+
+#title h1.done {
+    border-right: none;
+}
+
+#user_container {
+    position: relative;
+    display: flex;
+
+    justify-content: flex-start;
+    align-items: center;
+    font-style: italic;
+}
+
+#create_user {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    border: none;
+    border-radius: 20px;
+    box-shadow: 10px 20px 20px rgba(0, 0, 0, 0.3);
+
+    height: 600px;
+    width: 400px;
+
+    margin-top: 40px;
+    font-weight: bold;
+    font-size: 1.6em;
+}
+
+.line {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.08);
+    top: 20px;
+}
+
+.line2 {
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.3);
+    top: 400px;
+}
+.first_name input {
+    position: relative;
+    flex-direction: column;
+    display: flex;
+
+    border: 1px solid black;
+    border-radius: 20px;
+    top: 50px;
+    right: 100px; /* goes left */
+    outline: none;
+
+    padding: 10px;
+    border: none;
+    background: transparent;
+
+    pointer: cursor;
+}
+
+.first_name input:hover {
+    border-color: orange;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 20px;
+}
+
+.last_name input {
+    position: relative;
+    flex-direction: column;
+    display: flex;
+
+    top: 12px;
+    left: 100px; /* goes right; */
+    outline: none;
+
+    padding: 10px;
+    border: none;
+    background: transparent;
+    pointer: cursor;
+}
+
+.last_name input:hover {
+    border-color: orange;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 20px;
+}
+
+.birth_date {
+    position: relative;
+    flex-direction: column;
+    display: flex;
+
+    top: 28px;
+    right: 150px; /*left again */
+    font-size: 16px;
+}
+
+#day {
+    top: 23px;
+    left: 38px;
+    position: absolute;
+    transform: translateX(-50%);
+    font-size: 16px;
+    color: black;
+    width: 50px;
+    text-align: center;
+    background: transparent;
+}
+
+label[for="month"] {
+    font-size: 16px;
+    position: relative;
+    top: 10px;
+    right: 10px;
+}
+
+#month {
+    font-size: 16px;
+    position: relative;
+    top: 13px;
+    right: 10px;
+    background: transparent;
+    pointer: cursor;
+    outline: none;
+}
+
+label[for="year"] {
+    font-size: 16px;
+    position: relative;
+    top: -32px;
+    left: 110px;
+}
+
+#year {
+    font-size: 16px;
+    position: relative;
+    top: -28px;
+    left: 110px;
+    width: 80px;
+    text-align: center;
+    background: transparent;
+    pointer: cursor;
+    outline: none;
+}
+
+#date {
+    position: absolute;
+    top: 97%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 21px;
+    color: black;
+    text-decoration: underline;
+}
+/* change the ratio*/
+#male-container {
+    position: relative;
+    display: flex; /* Damit gap funktioniert */
+    align-items: center;
+    top: -10px; /* Hier anpassen, falls es sich zu stark verändert */
+    right: 185px;
+    font-size: 16px;
+    gap: 10px; /* Funktioniert nur mit display: flex */
+}
+
+/* Zugriff auf den klickbaren Button */
+#male-container input[type="radio"] {
+    position: relative;
+    width: 15px; /* Größe anpassen */
+    height: 20px;
+    cursor: pointer;
+    left: 64px;
+}
+
+#female-container {
+    position: relative;
+    align-items: center;
+    display: flex;
+    right: 100px;
+    font-size: 16px;
+    gap: 10px; /* Abstand zwischen Radio-Button und Label */
+    top: -32.5px;
+}
+
+#female-container input[type="radio"] {
+    position: relative;
+    width: 15px; /* Größe anpassen */
+    height: 20px;
+    cursor: pointer;
+    left: 80px;
+}
+
+#custom-container {
+    position: relative;
+    display: flex;
+    top: -358px;
+    left: 170px;
+    align-items: center;
+}
+
+#custom-container input[type="radio"] {
+    position: relative;
+    width: 15px; /* Größe anpassen */
+    height: 23px;
+    cursor: pointer;
+    left: 72px;
+    font-weight: bold;
+}
+
+p {
+    position: relative;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    right: 150px;
+}
+
+#phone-email-container {
+    position: relative;
+    display: flex;
+    top: -325px;
+    justify-content: center;
+    width: 95%;
+    outline: none;
+}
+#phone-email-container input[type="text"] {
+    position: relative;
+    width: 95%;
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    padding: 5px;
+    font-size: 16px;
+    left: 10px;
+    outline: none;
+}
+
+#new-password-container {
+    position: relative;
+    display: flex;
+    top: -300px;
+    width: 95%;
+    justify-content: center;
+}
+
+#new-password-container input[type="password"] {
+    position: relative;
+    width: 95%;
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    padding: 5px;
+    font-size: 16px;
+    left: 10px;
+    outline: none;
+}
+
+#register-container {
+    position: relative;
+    display: flex;
+    top: -200px;
+    justify-content: center;
+}
+
+#register-container button[type="submit"] {
+    position: relative;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    height: 30px;
+    width: 150px;
+    text-align: center;
+}
+
+#already-account {
+    position: relative;
+    display: flex;
+    top: -180px;
+    justify-content: center;
+}
+
+#already-account button[type="submit"] {
+    position: relative;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    color: blue;
+    cursor: pointer;
+    height: 30px;
+    width: 150px;
+    text-align: center;
+    background: transparent;
+}

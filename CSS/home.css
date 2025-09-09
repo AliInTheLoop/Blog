@@ -1,0 +1,184 @@
+body {
+    background-image: url(../Pictures/blog_background.jpg);
+    background-size: cover; /* Covers the entire viewport */
+    background-position: center; /* Centers the image */
+    background-attachment: fixed; /* Keeps it in place while scrolling */
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: serif;
+    font-size: 16px;
+
+    width: 100vw;
+}
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+#title h1 {
+    color: orange;
+    font-family: monospace;
+    font-size: 30px;
+    white-space: nowrap; /* Kein Zeilenumbruch */
+    overflow: hidden; /* Versteckt den Text, bis er "getippt" wird */
+    border-right: 2px solid black; /* Blinker-Effekt */
+    width: 0; /* Startet leer */
+
+    animation:
+        typing 4s steps(20, end) forwards,
+        blink 1s step-end infinite;
+}
+
+#title h1.done {
+    border-right: none;
+}
+
+.username {
+    position: relative; /* Important! */
+    display: inline-block;
+}
+
+.username input {
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+    background: rgba(0, 0, 0, 0.2);
+    outline: none;
+    border-radius: 10px;
+    width: 200px;
+}
+
+/* Controll the username input field and center it*/
+.username .placeholder {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+    color: white;
+    transition: all 0.6s ease;
+}
+
+/* Move label up when input is focused or contains text */
+.username input:focus + .placeholder,
+.username input:not(:placeholder-shown) + .placeholder {
+    top: -5px;
+    font-size: 16px;
+    color: black;
+}
+
+.password {
+    position: relative;
+    display: inline-block;
+}
+
+.password input {
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+    background: rgba(0, 0, 0, 0.2);
+    outline: none;
+    border-radius: 10px;
+    width: 200px;
+}
+
+/* controll the input password field and center it  */
+.password .placeholder {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.6s ease;
+    color: white;
+}
+
+/* Controlls the username and password transition effect
+if i click the input field it moves 15 px to the top
+*/
+.password input:focus + .placeholder,
+.password input:not(:placeholder-shown) + .placeholder {
+    top: -5px;
+    font-size: 16px;
+    color: black;
+}
+
+#date {
+    position: absolute;
+    top: 97%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 21px;
+    color: black;
+    text-decoration: underline;
+}
+
+/* Center the items in the border*/
+
+#container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+    gap: 12px;
+    transform: translateY(100%);
+}
+
+button {
+    position: relative;
+    max-width: 250px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+}
+
+.create_new_account button {
+    position: relative;
+    display: inline-block;
+
+    background: rgb(76, 190, 90);
+    padding: 10px;
+    border-radius: 5px;
+
+    border-radius: 5px;
+    width: 170px;
+}
+
+.forget_password button {
+    color: black;
+    padding: 10px 10px;
+    background: transparent;
+    border: none;
+}
+
+.login button {
+    padding: 8px 20px;
+    background: blue;
+
+    border-radius: 5px;
+    width: 170px;
+    color: white;
+}
+
+.button a {
+    display: inline-block;
+    position: relative;
+
+    top: 300px;
+    left: 50px;
+}

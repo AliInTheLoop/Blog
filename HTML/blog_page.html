@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Share your Journey</title>
+        <link href="../CSS/home.css" rel="stylesheet" />
+        <link href="../CSS/blog_page.css" rel="stylesheet" />
+    </head>
+    <body>
+        <div id="title">
+            <a href="main_page.html">
+                <h1>Share your Journey!</h1>
+            </a>
+        </div>
+        <textarea
+            cols="40"
+            rows="7"
+            placeholder="Write your blog here..."
+        ></textarea>
+
+        <div id="date">
+            <p id="date"></p>
+        </div>
+
+        <div id="send">
+            <button type="submit">Send</button>
+        </div>
+
+        <button class="like-button">
+            <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="gray"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M2 21h4V9H2v12zM22 10c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L13.17 2 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h7c.78 0 1.48-.45 1.82-1.12l3.58-7.16c.1-.18.16-.38.16-.59V10z"
+                />
+            </svg>
+            <span class="like-count">0</span>
+        </button>
+
+        <script src="../JS/blog.js"></script>
+    </body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <title>YourBlog</title>
+        <link rel="stylesheet" type="text/css" href="../CSS/home.css" />
+    </head>
+    <body>
+        <div id="title">
+            <h1>Share your Journey!</h1>
+        </div>
+
+        <form id="myForm" method="post">
+            <div id="container">
+                <label class="username">
+                    <input
+                        type="text"
+                        id="username"
+                        name="first_name"
+                        required
+                        placeholder=" "
+                    />
+                    <span class="placeholder">Username</span>
+                </label>
+
+                <label class="password">
+                    <input
+                        type="text"
+                        id="password"
+                        name="password"
+                        required
+                        placeholder=" "
+                    />
+                    <span class="placeholder">Password</span>
+                </label>
+                <div class="login">
+                    <button
+                        type="submit"
+                        onclick="setAction('../PHP/login.php')"
+                    >
+                        Login
+                    </button>
+                </div>
+
+                <div class="forget_password">
+                    <a href="forget_password.html">
+                        <button
+                            type="submit"
+                            onclick="location.href='forget_password.html'"
+                        >
+                            Forget Password
+                        </button>
+                    </a>
+                </div>
+
+                <div class="create_new_account">
+                    <button
+                        name="create_new_account"
+                        onclick="location.href='../HTML/create_user.html'"
+                    >
+                        Create New Account
+                    </button>
+                </div>
+            </div>
+            <div id="date">
+                <p id="date"></p>
+            </div>
+        </form>
+
+        <script src="../JS/blog.js"></script>
+    </body>
+</html>
